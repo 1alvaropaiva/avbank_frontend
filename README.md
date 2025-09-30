@@ -1,4 +1,4 @@
-# AvBank (Frontend)
+<h1 style="font-size:50px" align="center">AvBank (Frontend)</h1>
 
 ## Descrição
 Interface web para o desafio AvBank. Este frontend consome a API do projeto para oferecer autenticação, abertura de conta e operações bancárias básicas (depósito, saque, transferência), além do histórico de transações.
@@ -64,8 +64,6 @@ npm run preview
 - React 
 - TypeScript
 - Vite
-- React Router DOM
-- Axios
 - Tailwind CSS
 - ESLint (com TypeScript ESLint e plugins React)
 - PostCSS / Autoprefixer
@@ -74,8 +72,6 @@ npm run preview
 - React: criação da UI declarativa com componentes e hooks.
 - TypeScript: tipagem estática e melhor DX.
 - Vite: dev server rápido e bundler para build de produção.
-- React Router DOM: controle de rotas, incluindo proteção (PrivateRoute) e navegação programática.
-- Axios: cliente HTTP com interceptors para anexar/limpar o token e tratar 401.
 - Tailwind CSS: utilitários CSS para estilização rápida e consistente.
 - ESLint + TypeScript ESLint: linting e padronização do código.
 - PostCSS + Autoprefixer: processamento de CSS e compatibilidade entre navegadores.
@@ -149,8 +145,5 @@ avbank-frontend
 
 ## Tecnologias auxiliares necessárias
 - axios: cliente HTTP para consumir o backend.
-- react-router-dom: roteamento SPA e proteção de rotas.
-- tailwindcss: utilitários CSS para estilização rápida.
-- @tailwindcss/postcss, postcss, autoprefixer: pipeline CSS.
-- eslint, typescript-eslint, @eslint/js, plugins React: qualidade de código.
-- vite e @vitejs/plugin-react: desenvolvimento e build.
+- react-router-dom: controle de rotas, incluindo proteção (PrivateRoute) e navegação programática.
+
